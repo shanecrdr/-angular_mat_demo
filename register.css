@@ -1,0 +1,46 @@
+/*ADDED COMPONENTS MATTOOLBARMODULE, MATCARDMODULE, MATICONMODULE */
+
+.page-wrapper {
+  background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding: 20px;
+}
+
+.girly-card {
+  max-width: 500px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(252, 163, 197, 0.3);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.mat-toolbar {
+  background: linear-gradient(90deg, #ff80ab, #ba68c8) !important;
+  color: white;
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.radio-group {
+  margin: 15px 0;
+}
+
+button[type="submit"] {
+  width: 100%;
+  background: linear-gradient(45deg, #f06292, #ab47bc) !important;
+  color: white;
+  border-radius: 25px;
+  padding: 10px;
+}
